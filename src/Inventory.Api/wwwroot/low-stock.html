@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Low Stock - StockKeeper Inventory</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link href="css/site.css" rel="stylesheet">
+</head>
+<body>
+    <header id="navbar"></header>
+
+    <main class="container-xl page-content">
+        <div class="page-header">
+            <div>
+                <h1>Low stock</h1>
+                <div class="text-secondary">Products at or below their minimum stock level, most urgent first</div>
+            </div>
+            <button type="button" id="refreshButton" class="btn btn-outline-secondary">Refresh</button>
+        </div>
+
+        <div id="alertContainer"></div>
+        <div class="card">
+            <div id="lowStockTable"></div>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <script src="js/api.js"></script>
+    <script src="js/layout.js"></script>
+    <script src="js/low-stock.js"></script>
+</body>
+</html>
